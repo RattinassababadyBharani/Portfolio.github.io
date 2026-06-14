@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="icon" type="image/jpeg" href="images/moi.jpg">
+<title>Portfolio Bharani - BUT 3</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css">
+<link rel="stylesheet" type="text/css" href="style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    /* Styles additionnels pour les nouvelles sections exigées */
+    .table-eval { background-color: var(--bg-color); color: var(--text-color); }
+    .table-eval th { background-color: var(--accent-color); color: #fff; }
+    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin-bottom: 20px;}
+    .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 10px;}
+    .cultural-card { padding: 20px; border-left: 4px solid var(--accent-color); background: var(--bg-color); margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#" data-scroll-nav="0">
+            <img src="images/moi.jpg" alt="Logo Bharani">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"> 
+            <span class="fas fa-bars" style="color: var(--text-color);"></span> 
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto align-items-center">
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="0">Accueil</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="1">Mon Profil & PPP</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="2">Auto-évaluation</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="3">Bilan S5/S6 & Stage</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="4">Passeport Culturel</a> </li>
+                <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="5">Contact</a> </li>
+                <li class="nav-item theme-switch-wrapper">
+                    <button class="theme-switch" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="banner bg-alt-1" data-scroll-index='0'>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7 col-sm-12">
+          <div class="banner-text">
+            <h6>Portfolio  - BUT Informatique S6</h6>
+            <h2>Bharani RATTINASSABABADY</h2>
+            <p>Étudiant en 3ème année de BUT Informatique à USPN. Je suis passionné par le mélange entre la <strong>technique</strong> et l'<strong>humain</strong> (Management d'équipe). Mon objectif est de devenir chef de projets numériques.</p>
+            <ul>
+              <li>
+                <a href="pdf/Bharani_Stage_CV.pdf" target="_blank" class="btn btn-primary wow fadeInUp" data-wow-delay="0.4s">
+                    <i class="fas fa-file-pdf"></i> Mon CV au format PDF
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-5 col-sm-12 text-center"> 
+            <img src="imagescnam.jpg" alt="Sortie d'équipe au Musée des Arts et Métiers" class="img-fluid wow fadeInUp profile-photo-main" style="border-radius: 15px; box-shadow: 0px 10px 30px rgba(0,0,0,0.2);"/> 
+            <p class="mt-2 text-muted" style="font-size: 0.8rem;"><i>En équipe lors de notre sortie pédagogique au CNAM.</i></p>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section class="bg-alt-2 section-padding" data-scroll-index='1'>
+  <div class="container">
+    <div class="sectioner-header text-center">
+        <h3>Mon Profil & Poursuite d'Études (PPP)</h3>
+        <p>Ce qui m'anime et ma vision de l'avenir professionnel.</p>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-6 wow d-flex align-items-stretch fadeInUp">
+            <div class="about-card w-100">
+                <h4><i class="fas fa-bullseye text-primary"></i> Mes Objectifs (Court, Moyen, Long terme)</h4>
+                <ul class="mt-3">
+                    <li><strong>Court terme (2026-2028) :</strong> Je veux intégrer l'ESGI en cycle Mastère "Management et Conseil en SI" (Inscription validée).</li>
+                    <li><strong>Moyen terme :</strong> Je veux décrocher un CDI par la suite en tant que Consultant IT, Product Owner ou Proxy PO. Je veux diriger / piloter des projets et faire le lien entre la technique et le besoin du client (ou du projet).</li>
+                    <li><strong>Long terme :</strong> Je veux continuer ma passion pour l'écriture de films et séries et réaliser un court métrage et le mettre en ligne..</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6 wow d-flex align-items-stretch fadeInUp" data-wow-delay="0.2s">
+            <div class="about-card w-100">
+                <h4><i class="fas fa-lightbulb text-primary"></i> Ma Singularité</h4>
+                <p>Mon profil n'est pas juste un simple codeur et puis c'est tout, je m'intéresse à  <strong>l'impact de l'informatique sur notre monde</strong> :</p>
+                <ul>
+                    <li>L'évolution de l'IA dans le <strong> sport </strong>et comment cela pourrait changer certaines décisions d'arbitrages dans le football par exemple ou l'IA est présente dans la VAR (mais ne prends 0 decision encore) pour nous montrer sa version.</li>
+                    <li>Le <strong>Green IT</strong> : Il faut trouver des solutions pour sauver notre planète face à la consommation énergétique des serveurs ou encore l'utilisation de l'eau massivement pour refroidir ces serveurs.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-alt-1 section-padding" data-scroll-index='2'>
+  <div class="container">
+    <div class="sectioner-header text-center">
+        <h3>Tableau d'Auto-évaluation</h3>
+        <p>Bilan sur 3 compétences majeures du BUT Informatique (Niveau 3)</p>
+    </div>
+    
+    <div class="row">
+        <div class="col-12 wow fadeInUp">
+            <div class="table-responsive">
+                <table class="table table-bordered table-eval">
+                    <thead>
+                        <tr>
+                            <th>Compétences (Niveau 3)</th>
+                            <th>Acquis hard & soft skills</th>
+                            <th>Difficultés, ratages et rebonds (Comment j'ai surmonté)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1. Réaliser</strong><br><i>(Développement d'applications)</i><br><span class="badge badge-success">Niveau : Bon</span></td>
+                            <td>
+                                <strong>Hard :</strong> SQL, React Native, PHP, Architecture MVC.<br>
+                                <strong>Soft :</strong> Autonomie, manager une équipe de 6, besoin du client.
+                            </td>
+                            <td>
+                                <strong>Difficulté :</strong> Lors du projet Dexia, nous devions développer une application mobile en React Native, (nous avions aucune base), l'équipe étant habituée a développer des sites web full stack.<br>
+                                <strong>Rebond :</strong> Je me suis auto-formé rapidement via la documentation officielle, tuto Youtube ainsi qu'avec l'aide des IA comme Gemini ou encore Claude. Nous avons pris quelques semaines pour nous former sur ce sujet afiin de rendre une application fonctionnelle. Le livrable final est fonctionnel sur smartphone.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. Optimiser</strong><br><i>(Optimisation d'applications)</i><br><span class="badge badge-success">Niveau : Bon</span></td>
+                            <td>
+                                <strong>Hard :</strong> Optimisation de requêtes SQL (Oracle, BI Publisher), DAX, Power Query M.<br>
+                                <strong>Soft :</strong> Analyser et résolution de problèmes. 
+                            </td>
+                            <td>
+                                <strong>Difficulté :</strong>Gérer l'extraction des fichiers internes (entreprise) pour créer un rapport et le lier à Jira afin qu'il soit automatisé. .<br>
+                                <strong>Rebond :</strong> Encore une fois j'ai du comprendre l'utilisation de l'outil Power BI afin de le manier correctement et répondre au besoin de supression de la double saisie de temps des consultants. Donc encore une fois une formation en autonomie (IA, documentation officielle etc.) ainsi que l'aide de collègues, vu que c'était pendant mon stage.  
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. Collaborer</strong><br><i>(Travail en équipe et communication)</i><br><span class="badge badge-info">Niveau : Très bon</span></td>
+                            <td>
+                                <strong>Hard :</strong> GitHub, Discord, Outils de ticketing.<br>
+                                <strong>Soft :</strong> Communication transverse, animation de réunions Agile (Weekly), écoute active.
+                            </td>
+                            <td>
+                                <strong>Difficulté :</strong> Il est difficile de maintenir la cohésion et de suivre régulièrement le projet Dexia, car chacun d'entre nous a un emploi du temps très chargé.<br>
+                                <strong>Rebond :</strong> Jour résoudre ce problème, j'ai aidé à organiser des réunions régulières sur Discord, qui ont lieu chaque semaine ou tous les deux mois. Ces réunions sont bien structurées et nous nous concentrons uniquement sur les points qui bloquent le projet et sur les demandes des clients. Cela nous permet d'éviter les réunions inutiles et de gagner du temps.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-alt-2 section-padding" data-scroll-index='3'>
+  <div class="container">
+    <div class="sectioner-header text-center">
+        <h3>Bilan de la Formation & Expérience Pro</h3>
+    </div>
+    
+    <div class="row mb-5">
+        <div class="col-md-12 wow fadeInUp">
+            <h4 style="border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; margin-bottom: 20px;">Bilan SAÉ S5 & S6 : Le projet DEXIA</h4>
+        </div>
+        <div class="col-md-7 wow fadeInLeft">
+            <h5>L'enjeu et le cadre</h5>
+            <p>Le projet phare de ma dernière année a été <strong>Dexia</strong> (signifiant "droite" en grec, clin d'œil au swipe), une application mobile de recommandation de films. L'enjeu majeur était de livrer une application mobile 100% fonctionnelle alors que l'équipe n'avait qu'un bagage de développement Web Full Stack.</p>
+            
+            <h5>Méthodes employées et traces</h5>
+            <p>Nous avons adopté une approche de gestion de projet Agile :</p>
+            <ul>
+                <li><strong>Outils mobilisés :</strong> React Native, SQL, GitHub (versioning), Discord (communication).</li>
+                <li><strong>Méthodologie :</strong> Réunions hebdomadaires/bi-mensuelles pour faire des points de synchronisation, analyser les avancements, traiter les nouvelles demandes clients et lever les blocages.</li>
+            </ul>
+        </div>
+        <div class="col-md-5 wow fadeInRight text-center">
+            <div class="video-container shadow-sm">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/13btALJouOQ" title="Présentation App Dexia" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="text-muted mt-2 small">Démonstration vidéo de l'application Dexia.</p>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-12 wow fadeInUp">
+            <h4 style="border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; margin-bottom: 20px;">Découverte du monde professionnel : Stage de fin d'études</h4>
+        </div>
+        <div class="col-md-12 wow fadeInUp">
+            <div class="about-card">
+                <h5><i class="fas fa-building text-primary"></i> Mon rôle chez HR Path (Consultant Oracle)</h5>
+                <p>Mes missions étaient autour du reporting SQL (via des outils comme Oracle BI Publisher), de la mise en place d'environnements de développement en VBS, et d'un projet (faciliter le temps des consultants) sur Power BI visant à éviter la double saisie des temps des consultants depuis le logiciel SAP.</p>
+                
+                <h5 class="mt-4"><i class="fas fa-users-cog text-primary"></i> Culture d'entreprise et gestion de projet</h5>
+                <p>L'entreprise fonctionnait avec un rythme très professionnel : nous avions un <i>weekly</i> pour suivre l'avancement des projets et des tickets. Concernant mon projet Power BI, j'étais <strong>seul et en totale autonomie</strong>. Face aux blocages sur les langages DAX ou Power Query M, j'ai su combiner recherches indépendantes et sollicitation stratégique de l'expertise de mes collègues.</p>
+
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="p-3" style="background: rgba(var(--accent-color-rgb), 0.1); border-radius: 8px;">
+                            <h6><i class="fas fa-search text-primary"></i> Ce que j'ai découvert sur moi-même :</h6>
+                            <p class="mb-0 small">J'ai pris conscience de ma capacité à aborder des écosystèmes techniques massifs et complexes (reporting SQL poussé, création de rapports vitaux pour l'entreprise) sans avoir peur par l'inconnu.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mt-3 mt-md-0">
+                        <div class="p-3" style="background: rgba(var(--accent-color-rgb), 0.1); border-radius: 8px;">
+                            <h6><i class="fas fa-medal text-primary"></i> Ce dont je suis le plus fier :</h6>
+                            <p class="mb-0 small">Mon projet Power BI ! Ce fut une grande aventure car je partais de zéro. J'ai dû tout apprendre et concevoir seul. Livrer un outil qui facilite concrètement le quotidien des consultants est ma plus grande satisfaction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-alt-1 section-padding" data-scroll-index='4'>
+  <div class="container">
+    <div class="sectioner-header text-center">
+        <h3>Passeport Culturel</h3>
+        <p>Ouverture au monde, veille et curiosité intellectuelle.</p>
+    </div>
+    
+    <div class="row">
+        <div class="col-md-6 wow fadeInUp">
+            <div class="cultural-card">
+                <h4><i class="fas fa-satellite-dish text-primary"></i> Veille Technologique & Informationnelle</h4>
+                <p>Je cible ma veille sur deux axes qui seront très utiles dans notre futur :</p>
+                <ul>
+                    <li><strong>L'Intelligence Artificielle dans le sport :</strong> Je m'intéresse beaucoup aux systèmes d'arbitrage par IA en boxe anglaise (analyse et scoring des combats), une technologie qui pourrait révolutionner les prises de décision sportives.</li>
+                    <li><strong>Le Green IT :</strong> Je suis de près les avancées sur la réduction de l'empreinte carbone et la consommation en eau liée au refroidissement des datacenters.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+            <div class="cultural-card">
+                <h4><i class="fas fa-globe-americas text-primary"></i> Ouverture à l'international & Projets</h4>
+                <p>Ma passion pour le cinéma nourrit ma curiosité culturelle. J'aspire à :</p>
+                <ul>
+                    <li><strong>Étudier le cinéma à l'international :</strong> Mon rêve est de visiter les studios hollywoodiens pour comprendre le cinéma, avoir la chance de rencontrer des perosonnes qui ont de l'éxpérience pour m'apprendre à tourner mon premier film. </li>
+                    <li><strong>Développer mes compétences artistiques :</strong> Comprendre l'acting, la direction de la photographie, et me former en autodidacte à la réalisation de films.</li>
+                    <li><strong>Sorties pédagogiques :</strong> Comme illustré sur la page d'accueil, la visite au <i>Musée des Arts et Métiers</i> m'a permis de comprendre notre évolution technologique.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-alt-2 section-padding" data-scroll-index='5'>
+  <div class="container">
+    <div class="sectioner-header text-center">
+        <h3>Me Contacter</h3>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-6 wow fadeInUp text-center">
+             <div class="contact-info-box">
+                <img src="images/moi.jpg" class="rounded-circle mb-3" width="100" style="border: 3px solid var(--accent-color);" alt="Photo CV">
+                <h4>Mes coordonnées</h4>
+                <div class="mt-4 d-inline-block text-left">
+                    <p><i class="fas fa-phone mr-2 text-primary"></i> 07.49.93.12.47</p>
+                    <p><i class="fas fa-envelope mr-2 text-primary"></i> bharanirattina.pro@gmail.com</p>
+                    <p><a href="https://www.linkedin.com/in/bharani-rattinassababady/" target="_blank"><i class="fab fa-linkedin mr-2 text-primary"></i> Mon profil LinkedIn</a></p>
+                </div>
+             </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center">
+    <p>&copy; 2026 Bharani Rattinassababady - Portfolio S6 BUT Informatique</p>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/bharani-rattinassababady/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+      <li><a href="https://github.com/Bharani0426/SAE_BUT_INFO" target="_blank"><i class="fab fa-github"></i></a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script> 
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script> 
+<script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script> 
+<script src="js/scrollIt.min.js"></script> 
+<script src="js/wow.min.js"></script> 
+<script>
+  wow = new WOW(); wow.init();
+  $(document).ready(function(e) { $('.slider').bxSlider({ pager: false }); });
+    
+  $(window).on("scroll",function () {
+    var bodyScroll = $(window).scrollTop(), navbar = $(".navbar");
+    if(bodyScroll > 50){ navbar.addClass("nav-scroll"); } else{ navbar.removeClass("nav-scroll"); }
+  });
+
+  $(window).on("load",function (){
+    $.scrollIt({ easing: 'swing', scrollTime: 900, activeClass: 'active', onPageChange: null, topOffset: -63 });
+  });
+
+  const toggleButton = document.querySelector('#theme-toggle');
+  const body = document.body;
+  const icon = toggleButton.querySelector('i');
+  const currentTheme = localStorage.getItem('theme');
+  
+  if (currentTheme) {
+      body.setAttribute('data-theme', currentTheme);
+      if (currentTheme === 'dark') { icon.classList.replace('fa-moon', 'fa-sun'); }
+  }
+
+  toggleButton.addEventListener('click', function() {
+      if (body.getAttribute('data-theme') === 'dark') {
+          body.setAttribute('data-theme', 'light'); localStorage.setItem('theme', 'light');
+          icon.classList.replace('fa-sun', 'fa-moon');
+      } else {
+          body.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark');
+          icon.classList.replace('fa-moon', 'fa-sun');
+      }
+  });
+</script>
+</body>
+</html>
